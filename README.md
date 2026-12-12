@@ -5,19 +5,9 @@
 ### Full Stack Developer | Artificial Intelligence | Scientific Computing
 
 
-<div align="center">
-  <a href="https://linkedin.com/in/joaquim-koster">
-    <img width="120" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://joaquimkoster.com/">
-    <img width="120" src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://github.com/joaquimkoster">
-    <img width="120" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</div>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaquim-koster)
+[![Portfolio](https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joaquimkoster.com/)
+[![GitHub](https://img.shields.io/badge/%20GitHub%20-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joaquimkoster)
 
 ---
 
