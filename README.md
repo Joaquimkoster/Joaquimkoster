@@ -16,7 +16,7 @@ Computer Science Student · Technology Enthusiast
 
 ## About Me
 
-I'm a Computer Science student at Bento Quirino Technical College, based in Brazil, with a strong interest in software engineering, artificial intelligence and scientific computing.
+I'm a Computer Science student at Bento Quirino Technical College, based in Brazil
 
 - Fluent in Portuguese and German, with intermediate English skills.
 
