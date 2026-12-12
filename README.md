@@ -57,7 +57,6 @@ I enjoy building intelligent systems, developing full stack applications and exp
 ### Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 ### Artificial Intelligence & Scientific Computing
 
