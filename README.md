@@ -83,18 +83,6 @@ I enjoy building intelligent systems, developing full stack applications and exp
 
 ---
 
-## Currently Exploring
-
-- Machine Learning and Deep Learning
-- PyTorch and Physics Foundation Models
-- Physical AI and Surrogate Modeling
-- Computational Fluid Dynamics (CFD)
-- Data Science and Mathematical Modeling
-- Digital Forensics and Cybersecurity
-- Software and System Architecture
-
----
-
 
 ## GitHub Statistics
 
