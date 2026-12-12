@@ -78,8 +78,6 @@ I'm a Computer Science student at Bento Quirino Technical College, based in Braz
 
 ## Learning & Research Interests
 
-I'm passionate about technology and continuously expanding my knowledge across software engineering, artificial intelligence, scientific computing and engineering.
-
 My main areas of interest include:
 
 - Artificial Intelligence & Machine Learning
