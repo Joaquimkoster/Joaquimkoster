@@ -4,7 +4,6 @@
 
 ### Full Stack Developer | Artificial Intelligence | Scientific Computing
 
-Computer Science Student · Technology Enthusiast
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaquim-koster)
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://koster-tech.com)
