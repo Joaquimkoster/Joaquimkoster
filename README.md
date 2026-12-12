@@ -95,12 +95,6 @@ I enjoy building intelligent systems, developing full stack applications and exp
 
 ---
 
-## Certifications
-
-- NVIDIA Deep Learning Institute — OpenUSD
-- NVIDIA Deep Learning Institute — Kit-CAE Aerodynamics
-
----
 
 ## GitHub Statistics
 
