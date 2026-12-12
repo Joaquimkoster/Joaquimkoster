@@ -80,18 +80,6 @@ I enjoy building intelligent systems, developing full stack applications and exp
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
----
-
-## Featured Projects
-
-| Project | Description |
-| :--- | :--- |
-| **Project Meratan** | AI-powered digital forensics platform focused on evidence analysis, data correlation and investigation workflows. |
-| **Project Taurivan** | Research and development involving Physical AI, surrogate models and engineering simulation workflows. |
-| **Darly AI** | Personal AI assistant designed for automation, system integration and intelligent task management. |
-| **MuttiFlow** | Full stack management application for recipes, costs and events. |
-| **Lumina AI** | AI-powered customer support chatbot integrated with language models. |
-| **A&P Imports** | Responsive product catalog and e-commerce solution with WhatsApp integration. |
 
 ---
 
