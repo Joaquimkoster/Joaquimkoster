@@ -18,11 +18,7 @@ Computer Science Student · Technology Enthusiast
 
 I'm a Computer Science student at Bento Quirino Technical College, based in Brazil, with a strong interest in software engineering, artificial intelligence and scientific computing.
 
-I enjoy building intelligent systems, developing full stack applications and exploring how technology can solve complex real-world problems.
-
 - Currently working on software development and AI projects.
-- Exploring Machine Learning, Data Science and Physical AI.
-- Interested in system architecture, digital forensics and automation.
 - Linux enthusiast and continuous learner.
 - Fluent in Portuguese and German, with intermediate English skills.
 
@@ -80,6 +76,26 @@ I enjoy building intelligent systems, developing full stack applications and exp
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
+
+---
+
+## Learning & Research Interests
+
+I'm passionate about technology and continuously expanding my knowledge across software engineering, artificial intelligence, scientific computing and engineering.
+
+My main areas of interest include:
+
+- Artificial Intelligence & Machine Learning
+- Physical AI & Surrogate Modeling
+- Scientific Computing & Numerical Methods
+- Computational Engineering & Physics
+- Engineering Simulations & CFD
+- Software & System Architecture
+- Game Development & Game Engines
+- Data Science & Mathematical Modeling
+- High-Performance Computing (HPC)
+- Cybersecurity & Digital Forensics
+- Automation & Intelligent Systems
 
 ---
 
