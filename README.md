@@ -61,6 +61,8 @@ I enjoy building intelligent systems, developing full stack applications and exp
 
 ### Artificial Intelligence & Scientific Computing
 
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logo=alibabacloud&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
 ![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OpenUSD](https://img.shields.io/badge/OpenUSD-333333?style=for-the-badge)
