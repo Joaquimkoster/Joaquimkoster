@@ -111,7 +111,7 @@ My main areas of interest include:
 
 <div align="center">
 
-*"Always learning, always building."*
+*“Own little, know much, strengthen the body, cultivate the mind, and preserve freedom. Make existence a journey, not an accumulation of possessions.”*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=joaquimkoster&color=2166D1&style=flat-square&label=PROFILE+VIEWS)
 
