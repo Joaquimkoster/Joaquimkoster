@@ -18,8 +18,6 @@ Computer Science Student · Technology Enthusiast
 
 I'm a Computer Science student at Bento Quirino Technical College, based in Brazil, with a strong interest in software engineering, artificial intelligence and scientific computing.
 
-- Currently working on software development and AI projects.
-- Linux enthusiast and continuous learner.
 - Fluent in Portuguese and German, with intermediate English skills.
 
 ---
