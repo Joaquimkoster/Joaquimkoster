@@ -7,7 +7,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaquim-koster)
 [![Portfolio](https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joaquimkoster.com/)
-[![GitHub](https://img.shields.io/badge/%20GitHub%20-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joaquimkoster)
 
 ---
 
