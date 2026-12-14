@@ -4,9 +4,10 @@
 
 ### Full Stack Developer | Artificial Intelligence | Scientific Computing
 
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaquim-koster)
 [![Portfolio](https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joaquimkoster.com/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCC5voaPR7-m7pnVs4-9o3Fw)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joaquimkoster/)
 
 ---
 
