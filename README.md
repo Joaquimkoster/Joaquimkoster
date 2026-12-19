@@ -71,17 +71,11 @@ I'm a Computer Science student at Bento Quirino Technical College, based in Braz
 
 My main areas of interest include:
 
-- Artificial Intelligence & Machine Learning
-- Physical AI & Surrogate Modeling
-- Scientific Computing & Numerical Methods
-- Computational Engineering & Physics
-- Engineering Simulations & CFD
-- Software & System Architecture
-- Game Development & Game Engines
-- Data Science & Mathematical Modeling
-- High-Performance Computing (HPC)
-- Cybersecurity & Digital Forensics
-- Automation & Intelligent Systems
+- **AI & Data Science:** Machine Learning, Physical AI, Surrogate Modeling, Mathematical Modeling
+- **Scientific Computing:** Numerical Methods, HPC, Computational Engineering & Physics
+- **Engineering Simulation:** CFD and simulation workflows
+- **Software Engineering:** System Architecture, Automation & Intelligent Systems
+- **Game Development:** Game Engines
 
 ---
 
