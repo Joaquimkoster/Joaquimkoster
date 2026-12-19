@@ -17,17 +17,6 @@ I'm a Computer Science student at Bento Quirino Technical College, based in Braz
 
 - Fluent in Portuguese and German, with intermediate English skills.
 
----
-
-## Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Supermarket API](https://github.com/Joaquimkoster/Api-supermarket) | Product management REST API with validation, migrations and integration tests | Java, Spring Boot, Flyway, PostgreSQL |
-| [Game Backlog](https://github.com/Joaquimkoster/game-backlog-BQ) | REST API to register and track games | Java, Spring Boot, MySQL |
-| [Portfolio](https://github.com/Joaquimkoster/Portfolio) | Personal website with PT/EN versions and an interactive 3D globe | React, Vite, Blender |
-| [Automotive Aerodynamics](https://github.com/Joaquimkoster/nvidia-kit-cae-aerodynamics) | CFD visualization of airflow around a vehicle | NVIDIA Kit-CAE, Omniverse, OpenUSD |
-| [OpenUSD Fundamentals](https://github.com/Joaquimkoster/OpenUSD-Fundamentals-NVIDIA-DLI) | Modular industrial asset built during the NVIDIA DLI course | OpenUSD, Omniverse |
 
 ---
 
