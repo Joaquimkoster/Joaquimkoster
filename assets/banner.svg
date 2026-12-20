@@ -1,40 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">Joaquim Köster</title>
-  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Composição editorial em areia clara, com moldura verde-musgo e ícones de cursor, cubo, programação e planeta.</desc>
+  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Dark background with a subtle grid, bold white typography, and orbital line art.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop stop-color="#22292D" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#07090A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="310" fill="#07090A"/>
+  <ellipse cx="1000" cy="155" rx="350" ry="240" fill="url(#glow)"/>
+  <rect width="1200" height="310" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="3" fill="none" stroke="#252A2E"/>
 
-  <rect width="1200" height="310" fill="#E7DDCD"/>
-  <rect x="24.5" y="24.5" width="1151" height="261" fill="none" stroke="#52665C" stroke-width="1"/>
+  <text x="52" y="79" fill="#98A3AA" font-family="'Courier New', monospace" font-size="12" letter-spacing="2.4">&gt; TECHNOLOGY / SCIENCE / CREATIVITY</text>
+  <text x="48" y="155" fill="#E6EAED" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">JOAQUIM KÖSTER</text>
+  <text x="52" y="198" fill="#98A3AA" font-family="'Courier New', monospace" font-size="14" letter-spacing="2">EXPLORE. EXPERIMENT. BUILD.</text>
+  <path d="M52 236H108" stroke="#E6EAED" stroke-width="2"/>
+  <path d="M122 236H776" stroke="#252A2E"/>
 
-  <g fill="#24332D">
-    <text x="80" y="111" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="3">TECHNOLOGY / SCIENCE / CREATIVITY</text>
-    <text x="77" y="181" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="68" font-weight="400" letter-spacing="-1.6">Joaquim Köster</text>
-  </g>
-  <path d="M80 212H752" fill="none" stroke="#52665C" stroke-width="1"/>
-
-  <!-- Grade de quatro células quadradas; os ícones usam apenas contornos. -->
-  <g aria-hidden="true" fill="none" stroke="#52665C">
-    <g stroke-width="1">
-      <rect x="884" y="51" width="208" height="208"/>
-      <path d="M988 51V259M884 155H1092"/>
+  <g aria-hidden="true" fill="none" stroke="#98A3AA">
+    <g stroke-opacity="0.35" stroke-width="2"><path d="M1111.00 155.00L1116.00 155.00"/>
+      <path d="M1109.31 174.27L1114.24 175.14"/>
+      <path d="M1104.31 192.96L1109.00 194.67"/>
+      <path d="M1096.13 210.50L1100.46 213.00"/>
+      <path d="M1085.03 226.35L1088.86 229.56"/>
+      <path d="M1071.35 240.03L1074.56 243.86"/>
+      <path d="M1055.50 251.13L1058.00 255.46"/>
+      <path d="M1037.96 259.31L1039.67 264.00"/>
+      <path d="M1019.27 264.31L1020.14 269.24"/>
+      <path d="M1000.00 266.00L1000.00 271.00"/>
+      <path d="M980.73 264.31L979.86 269.24"/>
+      <path d="M962.04 259.31L960.33 264.00"/>
+      <path d="M944.50 251.13L942.00 255.46"/>
+      <path d="M928.65 240.03L925.44 243.86"/>
+      <path d="M914.97 226.35L911.14 229.56"/>
+      <path d="M903.87 210.50L899.54 213.00"/>
+      <path d="M895.69 192.96L891.00 194.67"/>
+      <path d="M890.69 174.27L885.76 175.14"/>
+      <path d="M889.00 155.00L884.00 155.00"/>
+      <path d="M890.69 135.73L885.76 134.86"/>
+      <path d="M895.69 117.04L891.00 115.33"/>
+      <path d="M903.87 99.50L899.54 97.00"/>
+      <path d="M914.97 83.65L911.14 80.44"/>
+      <path d="M928.65 69.97L925.44 66.14"/>
+      <path d="M944.50 58.87L942.00 54.54"/>
+      <path d="M962.04 50.69L960.33 46.00"/>
+      <path d="M980.73 45.69L979.86 40.76"/>
+      <path d="M1000.00 44.00L1000.00 39.00"/>
+      <path d="M1019.27 45.69L1020.14 40.76"/>
+      <path d="M1037.96 50.69L1039.67 46.00"/>
+      <path d="M1055.50 58.87L1058.00 54.54"/>
+      <path d="M1071.35 69.97L1074.56 66.14"/>
+      <path d="M1085.03 83.65L1088.86 80.44"/>
+      <path d="M1096.13 99.50L1100.46 97.00"/>
+      <path d="M1104.31 117.04L1109.00 115.33"/>
+      <path d="M1109.31 135.73L1114.24 134.86"/></g>
+    <circle cx="1000" cy="155" r="98" stroke-opacity="0.25"/>
+    <circle cx="1000" cy="155" r="80" stroke-opacity="0.18" stroke-dasharray="2 3"/>
+    <ellipse cx="1000" cy="155" rx="100" ry="35" transform="rotate(-32 1000 155)" stroke-opacity="0.4"/>
+    <g transform="translate(1000 155)" stroke="#E6EAED" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M0-39L35-19V21L0 41L-35 21V-19ZM-35-19L0 1L35-19M0 1V41"/>
     </g>
-
-    <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <!-- Cursor. -->
-      <path transform="translate(936 101)" d="M-17-25V23L-5 12L6 31L15 26L4 7H24Z"/>
-
-      <!-- Cubo. -->
-      <g transform="translate(1040 101)">
-        <path d="M0-25L24-12V15L0 29L-24 15V-12ZM-24-12L0 2L24-12M0 2V29"/>
-      </g>
-
-      <!-- Programação: os sinais são traçados, sem depender de uma fonte. -->
-      <path transform="translate(936 207)" d="M-13-17L-29 0L-13 17M13-17L29 0L13 17M6-23L-6 23"/>
-
-      <!-- Planeta com anel orbital. -->
-      <g transform="translate(1040 207)">
-        <circle r="22"/>
-        <ellipse rx="35" ry="10" transform="rotate(-28)"/>
-      </g>
-    </g>
+    <circle cx="1083" cy="103" r="3" fill="#E6EAED" stroke="none"/>
   </g>
 </svg>

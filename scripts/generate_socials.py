@@ -6,10 +6,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_DIRECTORY = ROOT / "assets" / "socials"
 
-BACKGROUND = "#E7DDCD"
-TEXT = "#24332D"
-ACCENT = "#52665C"
-SERIF = "'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif"
+BACKGROUND = "#07090A"
+TEXT = "#E6EAED"
+ACCENT = "#98A3AA"
+BORDER = "#252A2E"
+MONO = "'Courier New', monospace"
 
 CARDS = (
     (
@@ -43,6 +44,7 @@ CARDS = (
 def render_card(slug, label, icon):
     """Keep every card's frame, icon, divider, and label in fixed positions."""
     label = escape(label)
+    display_label = label.upper()
     description = (
         "Visit Joaquim Köster's portfolio."
         if slug == "portfolio"
@@ -51,13 +53,20 @@ def render_card(slug, label, icon):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-labelledby="{slug}-title {slug}-description">
   <title id="{slug}-title">{label}</title>
   <desc id="{slug}-description">{escape(description)}</desc>
-  <rect width="320" height="96" fill="{BACKGROUND}"/>
-  <rect x="0.5" y="0.5" width="319" height="95" fill="none" stroke="{ACCENT}" stroke-width="1"/>
-  <path d="M84 24V72" fill="none" stroke="{ACCENT}" stroke-width="1"/>
-  <g transform="translate(42 48)" fill="none" stroke="{ACCENT}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <defs>
+    <pattern id="{slug}-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="96" rx="3" fill="{BACKGROUND}"/>
+  <rect width="320" height="96" rx="3" fill="url(#{slug}-grid)"/>
+  <rect x="0.5" y="0.5" width="319" height="95" rx="3" fill="none" stroke="{BORDER}"/>
+  <path d="M80 28V68" fill="none" stroke="{BORDER}"/>
+  <g transform="translate(40 48)" fill="none" stroke="{TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       {icon}
   </g>
-  <text x="202" y="57" text-anchor="middle" fill="{TEXT}" font-family="{SERIF}" font-size="27" font-weight="400">{label}</text>
+  <text x="103" y="54" fill="{TEXT}" font-family="{MONO}" font-size="17" letter-spacing="1.5">{display_label}</text>
+  <path d="M286 54L298 42M289 42H298V51" fill="none" stroke="{ACCENT}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
 </svg>
 '''
 
