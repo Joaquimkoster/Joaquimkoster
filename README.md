@@ -8,7 +8,7 @@ Sou **Joaquim Köster**, tenho 17 anos e atualmente curso Informática no Colég
 
 Trabalho principalmente com desenvolvimento Full Stack, inteligência artificial e computação científica, mas também exploro áreas como modelagem 3D, desenvolvimento de jogos, simulações, Digital Twins e manutenção de servidores.
 
-Gosto de aprender e descobrir coisas por conta própria. Independentemente da ferramenta, plataforma, modelo de IA ou linguagem de programação, estou sempre disposto a experimentar e aprender algo novo.
+Gosto de aprender e descobrir coisas por conta própria. Independentemente da ferramenta, plataforma, modelo de IA ou linguagem de programação, estou sempre experimentando e aprendendo algo novo.
 
 Aqui organizo meus projetos, compartilho meus experimentos e documento o que venho aprendendo.
 
