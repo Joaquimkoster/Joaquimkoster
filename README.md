@@ -12,9 +12,9 @@ Here I organize my projects, share my experiments, and document what I've been l
 
 ---
 
-### Areas of interest
+## Areas of Interest
 
-`Full Stack` · `Artificial Intelligence` · `Scientific Computing` · `3D Modeling` · `Game Development` · `Simulations` · `Digital Twins` · `Server Infrastructure`
+`Software Development` · `Web Development` · `Artificial Intelligence` · `Scientific Computing` · `3D Modeling` · `OpenUSD` · `Simulation Visualization`
 
 ---
 
