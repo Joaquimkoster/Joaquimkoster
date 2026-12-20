@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Joaquim Köster — HPC / IA / COMPUTAÇÃO CIENTÍFICA / WEB &amp; SOFTWARE" width="100%" />
+  <img src="./assets/banner.svg" alt="Joaquim Köster — HPC / AI / SCIENTIFIC COMPUTING / WEB &amp; SOFTWARE" width="100%" />
 </div>
 
 ## About me

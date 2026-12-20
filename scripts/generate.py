@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "banner.svg"
 
 NAME = "Joaquim Köster"
-TAGLINE = "HPC / IA / COMPUTAÇÃO CIENTÍFICA / WEB & SOFTWARE"
+TAGLINE = "HPC / AI / SCIENTIFIC COMPUTING / WEB & SOFTWARE"
 
 BACKGROUND = "#07090A"
 TEXT = "#E6EAED"
