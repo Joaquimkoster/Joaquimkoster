@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">Joaquim Köster</title>
-  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Dark background with a subtle grid, bold white typography, and orbital line art.</desc>
+  <desc id="banner-description">HPC / IA / COMPUTAÇÃO CIENTÍFICA / WEB &amp; SOFTWARE. Dark background with a subtle grid, bold white typography, and orbital line art.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
@@ -15,9 +15,8 @@
   <rect width="1200" height="310" fill="url(#grid)"/>
   <rect x="0.5" y="0.5" width="1199" height="309" rx="3" fill="none" stroke="#252A2E"/>
 
-  <text x="52" y="79" fill="#98A3AA" font-family="'Courier New', monospace" font-size="12" letter-spacing="2.4">&gt; TECHNOLOGY / SCIENCE / CREATIVITY</text>
-  <text x="48" y="155" fill="#E6EAED" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">JOAQUIM KÖSTER</text>
-  <text x="52" y="198" fill="#98A3AA" font-family="'Courier New', monospace" font-size="14" letter-spacing="2">EXPLORE. EXPERIMENT. BUILD.</text>
+  <text x="48" y="144" fill="#E6EAED" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">JOAQUIM KÖSTER</text>
+  <text x="52" y="192" fill="#E6EAED" font-family="'Courier New', monospace" font-size="14" letter-spacing="1.5">&gt; HPC / IA / COMPUTAÇÃO CIENTÍFICA / WEB &amp; SOFTWARE</text>
   <path d="M52 236H108" stroke="#E6EAED" stroke-width="2"/>
   <path d="M122 236H776" stroke="#252A2E"/>
 

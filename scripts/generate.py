@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "banner.svg"
 
 NAME = "Joaquim Köster"
-EYEBROW = "TECHNOLOGY / SCIENCE / CREATIVITY"
+TAGLINE = "HPC / IA / COMPUTAÇÃO CIENTÍFICA / WEB & SOFTWARE"
 
 BACKGROUND = "#07090A"
 TEXT = "#E6EAED"
@@ -19,7 +19,7 @@ MONO = "'Courier New', monospace"
 
 def render_banner():
     """Draw a subtle grid, bold name, and orbital line illustration."""
-    name, eyebrow = map(escape, (NAME.upper(), EYEBROW))
+    name, tagline = map(escape, (NAME.upper(), TAGLINE))
     ticks = []
     for angle in range(0, 360, 10):
         theta = radians(angle)
@@ -29,7 +29,7 @@ def render_banner():
     tick_marks = "\n      ".join(ticks)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">{escape(NAME)}</title>
-  <desc id="banner-description">{eyebrow}. Dark background with a subtle grid, bold white typography, and orbital line art.</desc>
+  <desc id="banner-description">{tagline}. Dark background with a subtle grid, bold white typography, and orbital line art.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
@@ -44,9 +44,8 @@ def render_banner():
   <rect width="1200" height="310" fill="url(#grid)"/>
   <rect x="0.5" y="0.5" width="1199" height="309" rx="3" fill="none" stroke="{BORDER}"/>
 
-  <text x="52" y="79" fill="{ACCENT}" font-family="{MONO}" font-size="12" letter-spacing="2.4">&gt; {eyebrow}</text>
-  <text x="48" y="155" fill="{TEXT}" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">{name}</text>
-  <text x="52" y="198" fill="{ACCENT}" font-family="{MONO}" font-size="14" letter-spacing="2">EXPLORE. EXPERIMENT. BUILD.</text>
+  <text x="48" y="144" fill="{TEXT}" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">{name}</text>
+  <text x="52" y="192" fill="{TEXT}" font-family="{MONO}" font-size="14" letter-spacing="1.5">&gt; {tagline}</text>
   <path d="M52 236H108" stroke="{TEXT}" stroke-width="2"/>
   <path d="M122 236H776" stroke="{BORDER}"/>
 
