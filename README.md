@@ -18,6 +18,3 @@ Aqui organizo meus projetos, compartilho meus experimentos e documento o que ven
 
 `Full Stack` · `Artificial Intelligence` · `Scientific Computing` · `3D Modeling` · `Game Development` · `Simulations` · `Digital Twins` · `Server Infrastructure`
 
----
-
-[Meu site pessoal ↗](https://joaquimkoster.com/)
