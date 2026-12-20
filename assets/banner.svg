@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">Joaquim Köster</title>
-  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Composição editorial em marfim, com moldura marrom e ícones de cursor, cubo, programação e planeta.</desc>
+  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Composição editorial em areia clara, com moldura verde-musgo e ícones de cursor, cubo, programação e planeta.</desc>
 
-  <rect width="1200" height="310" fill="#F5EFE3"/>
-  <rect x="24.5" y="24.5" width="1151" height="261" fill="none" stroke="#71533C" stroke-width="1"/>
+  <rect width="1200" height="310" fill="#E7DDCD"/>
+  <rect x="24.5" y="24.5" width="1151" height="261" fill="none" stroke="#52665C" stroke-width="1"/>
 
-  <g fill="#171717">
+  <g fill="#24332D">
     <text x="80" y="111" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="3">TECHNOLOGY / SCIENCE / CREATIVITY</text>
     <text x="77" y="181" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="68" font-weight="400" letter-spacing="-1.6">Joaquim Köster</text>
   </g>
-  <path d="M80 212H752" fill="none" stroke="#71533C" stroke-width="1"/>
+  <path d="M80 212H752" fill="none" stroke="#52665C" stroke-width="1"/>
 
   <!-- Grade de quatro células quadradas; os ícones usam apenas contornos. -->
-  <g aria-hidden="true" fill="none" stroke="#71533C">
+  <g aria-hidden="true" fill="none" stroke="#52665C">
     <g stroke-width="1">
       <rect x="884" y="51" width="208" height="208"/>
       <path d="M988 51V259M884 155H1092"/>

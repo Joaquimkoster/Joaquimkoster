@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-labelledby="instagram-title instagram-description">
   <title id="instagram-title">Instagram</title>
   <desc id="instagram-description">Connect with Joaquim Köster on Instagram.</desc>
-  <rect width="320" height="96" fill="#F5EFE3"/>
-  <rect x="0.5" y="0.5" width="319" height="95" fill="none" stroke="#8B7055" stroke-width="1"/>
-  <path d="M84 24V72" fill="none" stroke="#8B7055" stroke-width="1"/>
-  <g transform="translate(42 48)" fill="none" stroke="#8B7055" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect width="320" height="96" fill="#E7DDCD"/>
+  <rect x="0.5" y="0.5" width="319" height="95" fill="none" stroke="#52665C" stroke-width="1"/>
+  <path d="M84 24V72" fill="none" stroke="#52665C" stroke-width="1"/>
+  <g transform="translate(42 48)" fill="none" stroke="#52665C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <rect x="-17" y="-17" width="34" height="34" rx="7"/>
       <circle r="7.5"/><circle cx="10" cy="-10" r="1.5"/>
   </g>
-  <text x="202" y="57" text-anchor="middle" fill="#181614" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="27" font-weight="400">Instagram</text>
+  <text x="202" y="57" text-anchor="middle" fill="#24332D" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="27" font-weight="400">Instagram</text>
 </svg>

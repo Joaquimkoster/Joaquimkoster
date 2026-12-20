@@ -6,9 +6,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_DIRECTORY = ROOT / "assets" / "socials"
 
-BACKGROUND = "#F5EFE3"
-TEXT = "#181614"
-BROWN = "#8B7055"
+BACKGROUND = "#E7DDCD"
+TEXT = "#24332D"
+ACCENT = "#52665C"
 SERIF = "'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif"
 
 CARDS = (
@@ -52,9 +52,9 @@ def render_card(slug, label, icon):
   <title id="{slug}-title">{label}</title>
   <desc id="{slug}-description">{escape(description)}</desc>
   <rect width="320" height="96" fill="{BACKGROUND}"/>
-  <rect x="0.5" y="0.5" width="319" height="95" fill="none" stroke="{BROWN}" stroke-width="1"/>
-  <path d="M84 24V72" fill="none" stroke="{BROWN}" stroke-width="1"/>
-  <g transform="translate(42 48)" fill="none" stroke="{BROWN}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="319" height="95" fill="none" stroke="{ACCENT}" stroke-width="1"/>
+  <path d="M84 24V72" fill="none" stroke="{ACCENT}" stroke-width="1"/>
+  <g transform="translate(42 48)" fill="none" stroke="{ACCENT}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       {icon}
   </g>
   <text x="202" y="57" text-anchor="middle" fill="{TEXT}" font-family="{SERIF}" font-size="27" font-weight="400">{label}</text>
