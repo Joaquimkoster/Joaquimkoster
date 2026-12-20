@@ -1,4 +1,4 @@
-"""Gera o banner do perfil como SVG independente, sem dependências externas."""
+"""Gera o banner editorial do perfil em SVG, sem dependências externas."""
 
 from html import escape
 from pathlib import Path
@@ -7,45 +7,54 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "banner.svg"
 
 NAME = "Joaquim Köster"
-TAGLINE = "Explore. Experiment. Build."
-SUBTITLE = "Technology / Science / Creativity"
-WEBSITE = "joaquimkoster.com"
+EYEBROW = "TECHNOLOGY / SCIENCE / CREATIVITY"
 
-BACKGROUND = "#FFFFFF"
-TEXT = "#181818"
-BEIGE = "#D6C3AC"
-BROWN = "#8C7057"
+BACKGROUND = "#F5EFE3"
+TEXT = "#171717"
+BROWN = "#71533C"
 
 
 def render_banner():
-    """Combina a tipografia com uma composição orgânica de formas e contornos."""
-    name, tagline, subtitle, website = map(
-        escape, (NAME, TAGLINE, SUBTITLE, WEBSITE)
-    )
+    """Desenha a moldura, a tipografia e os quatro ícones com vetores nativos."""
+    name, eyebrow = map(escape, (NAME, EYEBROW))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
-  <title id="banner-title">{name} — {tagline}</title>
-  <desc id="banner-description">{subtitle}. {website}. Fundo branco, tipografia preta e formas orgânicas em bege e marrom.</desc>
+  <title id="banner-title">{name}</title>
+  <desc id="banner-description">{eyebrow}. Composição editorial em marfim, com moldura marrom e ícones de cursor, cubo, programação e planeta.</desc>
 
   <rect width="1200" height="310" fill="{BACKGROUND}"/>
-  <rect x="0.5" y="0.5" width="1199" height="309" rx="14" fill="none" stroke="{BEIGE}" stroke-opacity="0.5"/>
+  <rect x="24.5" y="24.5" width="1151" height="261" fill="none" stroke="{BROWN}" stroke-width="1"/>
 
-  <path d="M64 59H96" fill="none" stroke="{BROWN}" stroke-width="2" stroke-linecap="round"/>
-
-  <g fill="{TEXT}" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">
-    <text x="61" y="124" font-size="54" font-weight="500" letter-spacing="-1.8">{name}</text>
-    <text x="64" y="168" font-size="22" font-weight="400" letter-spacing="0.1">{tagline}</text>
-    <text x="64" y="200" font-size="15" font-weight="400" letter-spacing="0.65">{subtitle}</text>
-    <text x="64" y="257" font-size="13" font-weight="400" letter-spacing="0.5">{website}</text>
+  <g fill="{TEXT}">
+    <text x="80" y="111" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="3">{eyebrow}</text>
+    <text x="77" y="181" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="68" font-weight="400" letter-spacing="-1.6">{name}</text>
   </g>
+  <path d="M80 212H752" fill="none" stroke="{BROWN}" stroke-width="1"/>
 
-  <!-- Forma vazada, traço livre e pequeno seixo: uma composição aberta. -->
-  <g aria-hidden="true">
-    <g transform="translate(969 153) rotate(28)">
-      <path d="M0-104C60-104 90-65 90-10C90 62 37 107-20 107C-70 107-96 70-94 23C-91-39-49-104 0-104Z" fill="{BEIGE}" fill-opacity="0.72"/>
-      <path d="M5-65C39-65 53-40 51-8C48 30 22 63-9 66C-38 69-55 46-52 17C-47-23-23-65 5-65Z" fill="{BACKGROUND}"/>
+  <!-- Grade de quatro células quadradas; os ícones usam apenas contornos. -->
+  <g aria-hidden="true" fill="none" stroke="{BROWN}">
+    <g stroke-width="1">
+      <rect x="884" y="51" width="208" height="208"/>
+      <path d="M988 51V259M884 155H1092"/>
     </g>
-    <path d="M914 264C944 245 984 221 1017 179C1050 137 1056 94 1040 63" fill="none" stroke="{BROWN}" stroke-width="1.5" stroke-linecap="round"/>
-    <ellipse cx="1090" cy="217" rx="13" ry="22" transform="rotate(32 1090 217)" fill="{BROWN}"/>
+
+    <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Cursor. -->
+      <path transform="translate(936 101)" d="M-17-25V23L-5 12L6 31L15 26L4 7H24Z"/>
+
+      <!-- Cubo. -->
+      <g transform="translate(1040 101)">
+        <path d="M0-25L24-12V15L0 29L-24 15V-12ZM-24-12L0 2L24-12M0 2V29"/>
+      </g>
+
+      <!-- Programação: os sinais são traçados, sem depender de uma fonte. -->
+      <path transform="translate(936 207)" d="M-13-17L-29 0L-13 17M13-17L29 0L13 17M6-23L-6 23"/>
+
+      <!-- Planeta com anel orbital. -->
+      <g transform="translate(1040 207)">
+        <circle r="22"/>
+        <ellipse rx="35" ry="10" transform="rotate(-28)"/>
+      </g>
+    </g>
   </g>
 </svg>
 """

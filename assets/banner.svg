@@ -1,26 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
-  <title id="banner-title">Joaquim Köster — Explore. Experiment. Build.</title>
-  <desc id="banner-description">Technology / Science / Creativity. joaquimkoster.com. Fundo branco, tipografia preta e formas orgânicas em bege e marrom.</desc>
+  <title id="banner-title">Joaquim Köster</title>
+  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Composição editorial em marfim, com moldura marrom e ícones de cursor, cubo, programação e planeta.</desc>
 
-  <rect width="1200" height="310" fill="#FFFFFF"/>
-  <rect x="0.5" y="0.5" width="1199" height="309" rx="14" fill="none" stroke="#D6C3AC" stroke-opacity="0.5"/>
+  <rect width="1200" height="310" fill="#F5EFE3"/>
+  <rect x="24.5" y="24.5" width="1151" height="261" fill="none" stroke="#71533C" stroke-width="1"/>
 
-  <path d="M64 59H96" fill="none" stroke="#8C7057" stroke-width="2" stroke-linecap="round"/>
-
-  <g fill="#181818" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif">
-    <text x="61" y="124" font-size="54" font-weight="500" letter-spacing="-1.8">Joaquim Köster</text>
-    <text x="64" y="168" font-size="22" font-weight="400" letter-spacing="0.1">Explore. Experiment. Build.</text>
-    <text x="64" y="200" font-size="15" font-weight="400" letter-spacing="0.65">Technology / Science / Creativity</text>
-    <text x="64" y="257" font-size="13" font-weight="400" letter-spacing="0.5">joaquimkoster.com</text>
+  <g fill="#171717">
+    <text x="80" y="111" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="3">TECHNOLOGY / SCIENCE / CREATIVITY</text>
+    <text x="77" y="181" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="68" font-weight="400" letter-spacing="-1.6">Joaquim Köster</text>
   </g>
+  <path d="M80 212H752" fill="none" stroke="#71533C" stroke-width="1"/>
 
-  <!-- Forma vazada, traço livre e pequeno seixo: uma composição aberta. -->
-  <g aria-hidden="true">
-    <g transform="translate(969 153) rotate(28)">
-      <path d="M0-104C60-104 90-65 90-10C90 62 37 107-20 107C-70 107-96 70-94 23C-91-39-49-104 0-104Z" fill="#D6C3AC" fill-opacity="0.72"/>
-      <path d="M5-65C39-65 53-40 51-8C48 30 22 63-9 66C-38 69-55 46-52 17C-47-23-23-65 5-65Z" fill="#FFFFFF"/>
+  <!-- Grade de quatro células quadradas; os ícones usam apenas contornos. -->
+  <g aria-hidden="true" fill="none" stroke="#71533C">
+    <g stroke-width="1">
+      <rect x="884" y="51" width="208" height="208"/>
+      <path d="M988 51V259M884 155H1092"/>
     </g>
-    <path d="M914 264C944 245 984 221 1017 179C1050 137 1056 94 1040 63" fill="none" stroke="#8C7057" stroke-width="1.5" stroke-linecap="round"/>
-    <ellipse cx="1090" cy="217" rx="13" ry="22" transform="rotate(32 1090 217)" fill="#8C7057"/>
+
+    <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Cursor. -->
+      <path transform="translate(936 101)" d="M-17-25V23L-5 12L6 31L15 26L4 7H24Z"/>
+
+      <!-- Cubo. -->
+      <g transform="translate(1040 101)">
+        <path d="M0-25L24-12V15L0 29L-24 15V-12ZM-24-12L0 2L24-12M0 2V29"/>
+      </g>
+
+      <!-- Programação: os sinais são traçados, sem depender de uma fonte. -->
+      <path transform="translate(936 207)" d="M-13-17L-29 0L-13 17M13-17L29 0L13 17M6-23L-6 23"/>
+
+      <!-- Planeta com anel orbital. -->
+      <g transform="translate(1040 207)">
+        <circle r="22"/>
+        <ellipse rx="35" ry="10" transform="rotate(-28)"/>
+      </g>
+    </g>
   </g>
 </svg>
