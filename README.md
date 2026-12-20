@@ -16,3 +16,13 @@ Here I organize my projects, share my experiments, and document what I've been l
 
 `Full Stack` · `Artificial Intelligence` · `Scientific Computing` · `3D Modeling` · `Game Development` · `Simulations` · `Digital Twins` · `Server Infrastructure`
 
+---
+
+### Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/joaquim-koster"><img src="./assets/socials/linkedin.svg" alt="LinkedIn" width="24%" /></a>
+  <a href="https://www.instagram.com/joaquimkoster/"><img src="./assets/socials/instagram.svg" alt="Instagram" width="24%" /></a>
+  <a href="https://www.youtube.com/channel/UCC5voaPR7-m7pnVs4-9o3Fw"><img src="./assets/socials/youtube.svg" alt="YouTube" width="24%" /></a>
+  <a href="https://joaquimkoster.com/"><img src="./assets/socials/portfolio.svg" alt="Portfolio" width="24%" /></a>
+</p>

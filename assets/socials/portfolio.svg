@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-labelledby="portfolio-title portfolio-description">
+  <title id="portfolio-title">Portfolio</title>
+  <desc id="portfolio-description">Visit Joaquim Köster&#x27;s portfolio.</desc>
+  <rect width="320" height="96" fill="#F5EFE3"/>
+  <rect x="0.5" y="0.5" width="319" height="95" fill="none" stroke="#8B7055" stroke-width="1"/>
+  <path d="M84 24V72" fill="none" stroke="#8B7055" stroke-width="1"/>
+  <g transform="translate(42 48)" fill="none" stroke="#8B7055" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle r="17"/><ellipse rx="7" ry="17"/>
+      <path d="M-17 0H17M-14-9H14M-14 9H14"/>
+  </g>
+  <text x="202" y="57" text-anchor="middle" fill="#181614" font-family="'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', P052, Georgia, serif" font-size="27" font-weight="400">Portfolio</text>
+</svg>
