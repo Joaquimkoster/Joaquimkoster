@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">Joaquim Köster</title>
-  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. Composição editorial em marfim, com moldura marrom e ícones de cursor, cubo, programação e planeta.</desc>
+  <desc id="banner-description">TECHNOLOGY / SCIENCE / CREATIVITY. An ivory editorial composition with a brown frame and cursor, cube, code, and planet icons.</desc>
 
   <rect width="1200" height="310" fill="#F5EFE3"/>
   <rect x="24.5" y="24.5" width="1151" height="261" fill="none" stroke="#71533C" stroke-width="1"/>
@@ -11,7 +11,7 @@
   </g>
   <path d="M80 212H752" fill="none" stroke="#71533C" stroke-width="1"/>
 
-  <!-- Grade de quatro células quadradas; os ícones usam apenas contornos. -->
+  <!-- Four square cells with outline-only icons. -->
   <g aria-hidden="true" fill="none" stroke="#71533C">
     <g stroke-width="1">
       <rect x="884" y="51" width="208" height="208"/>
@@ -22,15 +22,15 @@
       <!-- Cursor. -->
       <path transform="translate(936 101)" d="M-17-25V23L-5 12L6 31L15 26L4 7H24Z"/>
 
-      <!-- Cubo. -->
+      <!-- Cube. -->
       <g transform="translate(1040 101)">
         <path d="M0-25L24-12V15L0 29L-24 15V-12ZM-24-12L0 2L24-12M0 2V29"/>
       </g>
 
-      <!-- Programação: os sinais são traçados, sem depender de uma fonte. -->
+      <!-- Code symbols are drawn as paths, independent of fonts. -->
       <path transform="translate(936 207)" d="M-13-17L-29 0L-13 17M13-17L29 0L13 17M6-23L-6 23"/>
 
-      <!-- Planeta com anel orbital. -->
+      <!-- Planet with an orbital ring. -->
       <g transform="translate(1040 207)">
         <circle r="22"/>
         <ellipse rx="35" ry="10" transform="rotate(-28)"/>
