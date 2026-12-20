@@ -14,7 +14,7 @@ Here I organize my projects, share my experiments, and document what I've been l
 
 ## Areas of Interest
 
-`Software Development` · `Web Development` · `Artificial Intelligence` · `Scientific Computing` · `3D Modeling` · `OpenUSD` · `Simulation Visualization`
+`Software Development` · `Web Development` · `Artificial Intelligence` · `Scientific Computing` · `3D Modeling` · `Simulation Visualization`
 
 ---
 
